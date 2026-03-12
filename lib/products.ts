@@ -1,0 +1,98 @@
+import { Product } from './types'
+
+export const products: Product[] = [
+  {
+    id:1, name:'Apple AirPods Pro (2nd Gen) — USB-C with Active Noise Cancellation',
+    brand:'Apple', price:189.99, originalPrice:249.00,
+    rating:4.8, reviewCount:84321,
+    description:'AirPods Pro (2nd generation) feature up to 2x more Active Noise Cancellation, Adaptive Audio and Personalized Spatial Audio.',
+    details:['2x Active Noise Cancellation','Personalized Spatial Audio','Adaptive Transparency','Touch controls on stem','30 hrs total battery','USB-C charging case'],
+    images:['https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=800&q=80','https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=800&q=80','https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&q=80'],
+    colors:[{name:'White',hex:'#F5F5F5'}], sizes:['One Size'],
+    badge:'Best Seller', category:'Electronics', prime:true, inStock:true,
+  },
+  {
+    id:2, name:'Samsung 65" QLED 4K Smart TV — Q80C Series with Quantum HDR',
+    brand:'Samsung', price:997.99, originalPrice:1299.99,
+    rating:4.6, reviewCount:12840,
+    description:'Brilliant 4K QLED picture with Quantum HDR and Direct Full Array for stunning detail and contrast.',
+    details:['65" QLED 4K Display','Quantum HDR','Direct Full Array','Gaming Hub','Object Tracking Sound+','4 HDMI ports'],
+    images:['https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&q=80','https://images.unsplash.com/photo-1461151304267-38535e780c79?w=800&q=80','https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=800&q=80'],
+    colors:[{name:'Black',hex:'#1A1A1A'}], sizes:['55"','65"','75"','85"'],
+    badge:'Deal', category:'Electronics', prime:true, inStock:true,
+  },
+  {
+    id:3, name:"Nike Air Max 270 — Men's Lifestyle Running Shoes",
+    brand:'Nike', price:89.95, originalPrice:150.00,
+    rating:4.5, reviewCount:32109,
+    description:"Nike Air Max 270 delivers a super-soft ride with Nike's biggest heel Air unit yet.",
+    details:["Largest Air unit heel",'Foam midsole','Bootie construction','Rubber outsole','Mesh upper','Multiple colorways'],
+    images:['https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80','https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80','https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=800&q=80'],
+    colors:[{name:'Black/White',hex:'#1A1A1A'},{name:'White/Red',hex:'#F5F5F5'},{name:'Blue/Grey',hex:'#4A6FA5'}],
+    sizes:['7','8','9','10','11','12'],
+    badge:'Limited Deal', category:'Fashion', prime:true, inStock:true,
+  },
+  {
+    id:4, name:'Instant Pot Duo 7-in-1 Electric Pressure Cooker, 6 Quart',
+    brand:'Instant Pot', price:59.95, originalPrice:99.99,
+    rating:4.7, reviewCount:174320,
+    description:'7-in-1 multi-cooker: Pressure Cooker, Slow Cooker, Rice Cooker, Steamer, Sauté, Yogurt Maker and Warmer.',
+    details:['7-in-1 functionality','6-quart capacity','13 smart programs','Up to 70% faster cooking','10 safety mechanisms','Stainless steel inner pot'],
+    images:['https://images.unsplash.com/photo-1585515320310-259814833e62?w=800&q=80','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80','https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&q=80'],
+    colors:[{name:'Stainless',hex:'#B8B8B8'}], sizes:['3 Qt','6 Qt','8 Qt'],
+    badge:'#1 Best Seller', category:'Home & Kitchen', prime:true, inStock:true,
+  },
+  {
+    id:5, name:'Kindle Paperwhite (16 GB) — 6.8" display, Adjustable Warm Light',
+    brand:'Amazon', price:109.99, originalPrice:139.99,
+    rating:4.8, reviewCount:56710,
+    description:'Thinnest, lightest Kindle Paperwhite ever with flush-front design and 300 ppi glare-free display.',
+    details:['6.8" 300 ppi display','Adjustable warm light','16 GB storage','10 weeks battery','IPX8 waterproof','USB-C charging'],
+    images:['https://images.unsplash.com/photo-1592434134753-a70baf7979d5?w=800&q=80','https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80','https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=800&q=80'],
+    colors:[{name:'Black',hex:'#1A1A1A'},{name:'Agave',hex:'#4A7C59'},{name:'Violet',hex:'#7B68EE'}],
+    sizes:['8 GB','16 GB','32 GB'],
+    badge:"Amazon's Choice", category:'Electronics', prime:true, inStock:true,
+  },
+  {
+    id:6, name:'Hydro Flask 32 oz Wide Mouth Insulated Water Bottle',
+    brand:'Hydro Flask', price:34.95, originalPrice:49.95,
+    rating:4.8, reviewCount:64210,
+    description:'Double-wall vacuum insulation keeps drinks cold 24 hrs, hot 12 hrs. BPA-free stainless steel.',
+    details:['32 oz capacity','TempShield insulation','Cold 24 hrs / Hot 12 hrs','18/8 stainless steel','BPA-free','Dishwasher safe'],
+    images:['https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&q=80','https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80','https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80'],
+    colors:[{name:'Pacific',hex:'#1E8BB5'},{name:'Black',hex:'#1A1A1A'},{name:'Olive',hex:'#6B7C3E'},{name:'Flamingo',hex:'#F4759E'}],
+    sizes:['18 oz','24 oz','32 oz','40 oz'],
+    badge:"Amazon's Choice", category:'Sports', prime:true, inStock:true,
+  },
+  {
+    id:7, name:'LEGO Technic Land Rover Defender 42110 Building Kit — 2573 Pieces',
+    brand:'LEGO', price:159.99, originalPrice:199.99,
+    rating:4.9, reviewCount:9820,
+    description:'Build the iconic Land Rover Defender with opening doors, 4-speed gearbox, and detailed V8 engine.',
+    details:['2573 pieces','4-speed sequential gearbox','Opening doors, hood & trunk','Detailed V8 engine','Independent suspension','Ages 11+'],
+    images:['https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800&q=80','https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80','https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?w=800&q=80'],
+    colors:[{name:'Multi',hex:'#E8B84B'}], sizes:['One Size'],
+    badge:'Top Rated', category:'Toys & Games', prime:true, inStock:true,
+  },
+  {
+    id:8, name:'adidas Ultraboost 22 Running Shoes — Responsive BOOST Midsole',
+    brand:'Adidas', price:119.95, originalPrice:190.00,
+    rating:4.6, reviewCount:18430,
+    description:'BOOST midsole for incredible energy return. Made with 50% recycled materials.',
+    details:["Continental™ Rubber outsole",'BOOST midsole','Linear Energy Push system','Primeknit+ upper','TORSION SYSTEM','50% recycled materials'],
+    images:['https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80','https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80','https://images.unsplash.com/photo-1556906781-9a412961a28c?w=800&q=80'],
+    colors:[{name:'Core Black',hex:'#1A1A1A'},{name:'Cloud White',hex:'#F5F5F5'},{name:'Solar Red',hex:'#FF4444'}],
+    sizes:['7','8','9','10','11','12'],
+    category:'Fashion', prime:true, inStock:true,
+  },
+]
+
+export const categories = [
+  {name:'Electronics',emoji:'📱'},{name:'Fashion',emoji:'👟'},
+  {name:'Home & Kitchen',emoji:'🍳'},{name:'Books',emoji:'📚'},
+  {name:'Toys & Games',emoji:'🧩'},{name:'Sports',emoji:'💧'},
+  {name:'Beauty',emoji:'💄'},{name:'Automotive',emoji:'🚗'},
+]
+
+export function getProductById(id:number){ return products.find(p=>p.id===id) }
+export function getRelated(id:number){ return products.filter(p=>p.id!==id).slice(0,4) }

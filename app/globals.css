@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Helvetica Neue",Arial,sans-serif;
+  background:#EAEDED;color:#0F1111;
+  font-size:14px;-webkit-font-smoothing:antialiased;
+}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.anim-up{animation:fadeUp .35s ease both}
+.anim-in{animation:fadeIn .3s ease both}
+.d1{animation-delay:.05s}.d2{animation-delay:.1s}.d3{animation-delay:.15s}.d4{animation-delay:.2s}
+.d5{animation-delay:.25s}.d6{animation-delay:.3s}.d7{animation-delay:.35s}.d8{animation-delay:.4s}
+
+/* Cards */
+.az-card{background:#fff;border:1px solid #DDD;border-radius:8px}
+.az-card-h{transition:box-shadow .2s,border-color .2s}
+.az-card-h:hover{box-shadow:0 2px 12px rgba(0,0,0,.14);border-color:#C8C8C8}
+
+/* Buttons */
+.btn-yellow{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:.55rem 1.1rem;
+  background:linear-gradient(to bottom,#F7DFA5,#F0C14B);
+  color:#111;border:1px solid #A88734;border-radius:3px;font-size:13px;cursor:pointer;
+  transition:filter .15s;
+}
+.btn-yellow:hover{filter:brightness(.95)}
+.btn-orange{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:.55rem 1.1rem;
+  background:linear-gradient(to bottom,#F99B0D,#E47911);
+  color:#111;border:1px solid #A55B03;border-radius:3px;font-size:13px;cursor:pointer;
+  transition:filter .15s;
+}
+.btn-orange:hover{filter:brightness(.95)}
+.btn-az-dark{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:.55rem 1.1rem;background:#232F3E;color:#fff;
+  border:1px solid #131921;border-radius:3px;font-size:13px;cursor:pointer;
+  transition:background .15s;
+}
+.btn-az-dark:hover{background:#37475A}
+
+/* Form fields */
+.az-field{
+  width:100%;padding:.5rem .75rem;border:1px solid #888;border-radius:3px;
+  font-size:13px;outline:none;background:#fff;
+  transition:border-color .15s,box-shadow .15s;
+}
+.az-field:focus{border-color:#E77600;box-shadow:0 0 0 3px rgba(231,118,0,.22)}
+.az-err{border-color:#B12704!important}
+.az-ok{border-color:#067D62!important}
+
+/* Stars */
+.stars{color:#FF9900}
+
+/* Prime */
+.prime{color:#00A8E1;font-size:12px;font-weight:700}
+
+/* Badge */
+.badge{display:inline-block;padding:1px 6px;border-radius:3px;font-size:11px;font-weight:700;letter-spacing:.04em}
+.badge-orange{background:#FF9900;color:#fff}
+.badge-red{background:#B12704;color:#fff}
+.badge-green{background:#067D62;color:#fff}
+.badge-yellow{background:#FEBD69;color:#111}
+
+/* Spinner */
+.spinner{width:18px;height:18px;border:2px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
+
+/* Scrollbar */
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:#EAEDED}
+::-webkit-scrollbar-thumb{background:#C8C8C8;border-radius:3px}
+.no-scroll::-webkit-scrollbar{display:none}
+.no-scroll{-ms-overflow-style:none;scrollbar-width:none}
